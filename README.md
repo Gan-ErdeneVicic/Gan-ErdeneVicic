@@ -288,9 +288,9 @@ Resource planning and enterprise scheduling solutions.
 
 ```yaml
 developer:
-  name: Gan-Erdene
+  name: Gan-Erdene Kenie
   role: Full Stack Developer
-  location: Mongolia
+  location: EU
 
   specializations:
     - Full Stack Development
