@@ -12,8 +12,8 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Gan-ErdeneVicic&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS)
-[![GitHub](https://img.shields.io/badge/GitHub-Gan--Erdene-181717?style=for-the-badge&logo=github)](https://github.com/Gan-ErdeneVicic)
-![Location](https://img.shields.io/badge/Location-Mongolia-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-Gan--Erdene-Kenie-181717?style=for-the-badge&logo=github)](https://github.com/Gan-ErdeneVicic)
+![Location](https://img.shields.io/badge/Location-EU-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
